@@ -8,6 +8,8 @@ I am especially in need of someone to help with this GitHub site, particularly t
 
 Of course, _Darwin_ is named in honor of one of the most important scientists of all time: [Charles Darwin](https://en.wikipedia.org/wiki/Charles_Darwin).
 
+## Learning more about _Darwin_
+
 [[Goals and Architecture|Goals and Architecture]]
 
 [[Status]]
