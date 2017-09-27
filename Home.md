@@ -12,4 +12,6 @@ Of course, _Darwin_ is named in honor of one of the most important scientists of
 
 [[Status]]
 
+[[Dependencies]]
+
 [[Developer's Guide]]
