@@ -6,4 +6,4 @@ I welcome contributors, suggestions, fixes, testers, documenters, anyone what sh
 
 I am especially in need of someone to help with this GitHub site, especially this Wiki, an issues tracker, project management and, especially, someone to set up continuous integration.
 
-[[Goals and Architecture|Goals_and_Architecture]]. 
+[[Goals and Architecture|Goals and Architecture]]
