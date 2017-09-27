@@ -5,10 +5,7 @@
 _Darwin_ is a general purpose framework for performing evolutionary computation (via so-called genetic algorithms). The types defined in the framework are as generic as possible, thus allowing the
 programmer to extend these types for their own purposes. Generally speaking, these types which may be extended are in the form of traits.
 
-Nevertheless, in contrast to the extensibility of the types, there is a certain structure which is normally followed to
-* ensure that evolution proceeds as expected.
-* This basic structure follows the natural world as much as is reasonably possible.
-* Of course, if you don't want this full structure, you aren't obliged to utilize all of it.
+Nevertheless, in contrast to the extensibility of the types, there is a certain structure which is normally followed to ensure that evolution proceeds as expected. This basic structure follows the natural world as much as is reasonably possible. Of course, if you don't want this full structure, you aren't obliged to utilize all of it.
 
 The full progression begins with a _Sequence[B]_, consisting of a _Seq_ of bases, each of parametric type _B_ (defined by the extender).
 A _Sequence_ is transcribed into _Genotype[G,P]_ via a _Transcriber[B,G]_.
