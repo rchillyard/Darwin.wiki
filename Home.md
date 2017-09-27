@@ -4,6 +4,6 @@ Darwin is a framework for evolutionary computation (genetic algorithms, if you p
 
 I welcome contributors, suggestions, fixes, testers, documenters, anyone what shares my vision of the best possible framework for the Big Data era of computation.
 
-I am especially in need of someone to help with this GitHub site, especially this Wiki, an issues tracker, project management and, especially, someone to set up continuous integration.
+I am especially in need of someone to help with this GitHub site, particularly this Wiki, an issues tracker, project management and, if possible, someone to set up continuous integration.
 
 [[Goals and Architecture|Goals and Architecture]]
