@@ -11,3 +11,5 @@ Of course, _Darwin_ is named in honor of one of the most important scientists of
 [[Goals and Architecture|Goals and Architecture]]
 
 [[Status]]
+
+[[Developer's Guide]]
